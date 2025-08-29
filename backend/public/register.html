@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Create Account</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+</head>
+<body>
+  <div>
+    <h1>Create account</h1>
+    <p><a href="/">Back to login</a></p>
+    <form id="register-form">
+      <input id="reg-username" type="text" placeholder="Username" required />
+      <input id="reg-password" type="password" placeholder="Password" required minlength="6" />
+      <button type="submit">Register</button>
+    </form>
+    <p id="register-error"></p>
+  </div>
+  <script type="module" src="/js/register.js"></script>
+</body>
+</html>
